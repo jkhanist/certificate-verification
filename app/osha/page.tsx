@@ -23,7 +23,7 @@ export default function CertificateSearch() {
     try {
       setLoading(true)
       const response = await fetch(
-        'https://opensheet.elk.sh/1alsvX-fNp0fmvkhINMzMAfUcAl4i752s6TeLYRnnxRg/OSHA',
+        'https://opensheet.elk.sh/1B489u3H7N9q5pR-RlCzXKSudhHmio3B4YEfmq9MCwS0/VerifyCertificate',
         {
           cache: 'no-store', // Disable caching
         }
