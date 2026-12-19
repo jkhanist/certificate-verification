@@ -1,0 +1,86 @@
+/* Look matched to tuvalid.com: maroon #710125, Open Sans */
+.container {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+  color: #333;
+  font-family: var(--font-open-sans), sans-serif;
+}
+
+.searchContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.input {
+  text-align: center;
+  font-family: var(--font-open-sans), sans-serif;
+  font-size: 16px;
+  color: #333;
+  padding: 14px 20px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+}
+
+.input:focus {
+  border-color: #710125;
+}
+
+.buttonContainer {
+  display: flex;
+  justify-content: center;
+}
+
+.button {
+  font-family: Helvetica, Arial, sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 14px 36px;
+  background: #710125;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.button:hover,
+.button:focus {
+  background: #2d0010;
+}
+
+.error {
+  color: #710125;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.loading {
+  color: #777;
+  text-align: center;
+}
+
+.resultContainer {
+  background: #e8f5ec;
+  border-left: 4px solid #1e7e34;
+  padding: 10px 32px 20px;
+  border-radius: 4px;
+}
+
+.resultContainer h2 {
+  color: #1e7e34;
+}
+
+.invalidResultContainer {
+  background: #fbe9ee;
+  border-left: 4px solid #710125;
+  color: #710125;
+  padding: 10px 32px 20px;
+  border-radius: 4px;
+}
+
+.detail {
+  margin-bottom: 10px;
+}
