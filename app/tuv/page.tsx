@@ -21,6 +21,7 @@ export default function CertificateSearch() {
   const handleSearch = async () => {
     try {
       setLoading(true);
+      setError(''); // unmount old error so the shake replays
       const response = await fetch(
         'https://opensheet.elk.sh/1alsvX-fNp0fmvkhINMzMAfUcAl4i752s6TeLYRnnxRg/TUV',
         {
@@ -40,6 +41,7 @@ export default function CertificateSearch() {
       } else {
         setCertificateData(null);
         setError('Certificate not found');
+        navigator.vibrate?.(200); // buzz on phones that support it (not iOS)
         setLoading(false);
       }
     } catch (err) {
@@ -66,20 +68,23 @@ export default function CertificateSearch() {
         </div>
       </div>
 
-      {error && <div className={styles.error}>{error}</div>}
+      {error && <div className={`${styles.error} shake`}>{error}</div>}
 
       {loading && (
         <div className={styles.loading}>Searching certificate...</div>
       )}
       {!loading && certificateData && (
         <div
-          className={
+          className={`${
             certificateData.Status === 'Valid'
               ? styles.resultContainer
               : styles.invalidResultContainer
-          }
+          } reveal`}
         >
           <h2>
+            {certificateData.Status === 'Valid' && (
+              <span className='tick' aria-hidden>✓</span>
+            )}
             {certificateData['Status'] === 'Expired' ? 'Expired' : 'Valid'}{' '}
             Certificate{' '}
           </h2>
