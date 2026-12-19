@@ -23,7 +23,7 @@ export default function CertificateSearch() {
       setLoading(true);
       setError(''); // unmount old error so the shake replays
       const response = await fetch(
-        'https://opensheet.elk.sh/1YBTzopREWhETbOHNE4JW0GEjHCqLqjJMUoxAEd8baVU/TUVVALID',
+        'https://opensheet.elk.sh/1YBTzopREWhETbOHNE4JW0GEjHCqLqjJMUoxAEd8baVU/1',
         {
           cache: 'no-store', // Disable caching
         }
